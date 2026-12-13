@@ -10,6 +10,8 @@ The Disclosure Delta makes those changes easier to inspect. It connects individu
 
 **The goal is to make the public record of that incident more transparent and traceable.**
 
+[Click here to view the project.](https://anwitadpillai.github.io/the-disclosure-delta/)
+
 ---
 
 ## Why this project exists
