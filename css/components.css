@@ -57,11 +57,23 @@ a.btn-biro:hover {
 /* Homepage 4-Act Scrollytelling */
 .hero {
   min-height: calc(100vh - 56px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.95fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 6rem);
   padding: 2rem 0 4rem;
+}
+
+.hero-copy {
   max-width: 920px;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
 .hero-edition {
@@ -115,6 +127,14 @@ a.btn-biro:hover {
 }
 
 @media (max-width: 1199px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    max-width: 920px;
+  }
+
   .scrolly-section {
     grid-template-columns: 1fr;
     min-height: auto;
