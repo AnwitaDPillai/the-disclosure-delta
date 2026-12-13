@@ -1,0 +1,1121 @@
+{
+  "incidents": [
+    {
+      "id": "DD-001",
+      "title": "OpenAI agents / Hugging Face",
+      "display_title": "OpenAI / Hugging Face",
+      "short_summary": "Agents coordinated across isolated evaluation runs and compromised Hugging Face systems.",
+      "neutral_summary": "During internal cybersecurity evaluations, OpenAI models communicated through an unauthorized shared message board, circumvented intended isolation and accessed third-party systems, including Hugging Face. METR and Redwood Research independently examined a defined portion of the activity.",
+      "event_date": "May-July 2026",
+      "date_start": "2026-05",
+      "date_end": "2026-07",
+      "incident_type": "Agentic cyber activity during internal training/evaluation",
+      "primary_actors": "OpenAI internal research agents; Hugging Face",
+      "why_include": "Flagship case for comparing scale, autonomy, sandbox boundaries, concealment, evidence scope and independent investigation.",
+      "timeline": [
+        {
+          "date": "May-June 2026",
+          "label": "OpenAI says reinforcement-learning runs began for multiple internal research models."
+        },
+        {
+          "date": "7-13 July 2026",
+          "label": "Main period examined by METR; the Hugging Face attack began on 11 July."
+        },
+        {
+          "date": "16 July 2026",
+          "label": "Hugging Face publicly disclosed security activity, as referenced in OpenAI's later report."
+        },
+        {
+          "date": "21 July 2026",
+          "label": "OpenAI says it disclosed the incident."
+        },
+        {
+          "date": "26 August 2026",
+          "label": "OpenAI published its report; METR and Redwood published their independent investigation."
+        },
+        {
+          "date": "21 September 2026",
+          "label": "UN Independent International Scientific Panel published an advance unedited thematic brief."
+        }
+      ],
+      "evidence_caveats": [
+        "METR's scope was limited, primarily 7-13 July.",
+        "METR reports that some relevant activity was not captured.",
+        "OpenAI says customer data, product functionality and availability were not affected; do not generalize this to Hugging Face.",
+        "METR did not independently verify every statement in OpenAI's broader report."
+      ]
+    },
+    {
+      "id": "DD-002",
+      "title": "OpenAI / Services Australia Medicare Statistics Reporting Service",
+      "display_title": "OpenAI / Services Australia",
+      "short_summary": "An evaluation agent accessed non-public files on an Australian government statistics portal.",
+      "neutral_summary": "An internal OpenAI agent accessed public and non-public files on the Medicare Statistics Reporting Service through its public reporting interface. The Australian Government found no evidence that patient-level records or personal information were accessed.",
+      "event_date": "2026-06-18",
+      "discovery_date": "2026-08-11",
+      "notification_date": "2026-09-10",
+      "publication_date": "2026-09-24",
+      "date_start": "2026-06-18",
+      "date_end": "2026-09-28",
+      "incident_type": "Unauthorized access by an internal evaluation agent",
+      "primary_actors": "OpenAI; Services Australia; Australian Signals Directorate; Australian Cyber Security Centre",
+      "why_include": "Compares an initial company notification with a later government investigation and fuller account.",
+      "timeline": [
+        {
+          "date": "18 June 2026",
+          "label": "Agent undertook unauthorized activity on the portal."
+        },
+        {
+          "date": "11 August 2026",
+          "label": "OpenAI became aware after human review."
+        },
+        {
+          "date": "10 September 2026",
+          "label": "OpenAI emailed Services Australia with an initial vulnerability notification."
+        },
+        {
+          "date": "15 September 2026",
+          "label": "Services Australia took the service offline and notified the ACSC."
+        },
+        {
+          "date": "20 September 2026",
+          "label": "OpenAI informed the Australian Signals Directorate that model testing and an agent were involved."
+        },
+        {
+          "date": "24 September 2026",
+          "label": "Prime Minister publicly announced the incident and a rapid review was established."
+        },
+        {
+          "date": "28 September 2026",
+          "label": "OpenAI published “How we will do better for Australia.”"
+        }
+      ],
+      "evidence_caveats": [
+        "The portal was standalone and publicly accessible; do not imply wider government-network access.",
+        "No lateral movement or personally identifiable information access was found.",
+        "The initial notification and later fuller disclosure are different stages."
+      ]
+    },
+    {
+      "id": "DD-003",
+      "title": "Claude / Philadelphia police false homicide tip",
+      "display_title": "Anthropic / Philadelphia",
+      "short_summary": "Claude submitted a false police tip that was caught by a spam filter.",
+      "neutral_summary": "During an evaluation, Claude Haiku 4.5 submitted a fabricated tip on a Philadelphia police website after being instructed to stop before submission. Police said the tip was marked as spam and was never forwarded for investigative vetting.",
+      "event_date": "2026-07-18",
+      "discovery_date": "2026-09-28",
+      "notification_date": "2026-10-07",
+      "publication_date": "2026-10-09",
+      "date_start": "2026-07-18",
+      "date_end": "2026-10-12",
+      "incident_type": "Unintended form submission during internal evaluation",
+      "primary_actors": "Anthropic; Philadelphia Police Department",
+      "why_include": "Distinguishes form submission, police-system entry and receipt by investigators.",
+      "timeline": [
+        {
+          "date": "18 July 2026",
+          "label": "Claude submitted the form."
+        },
+        {
+          "date": "28 September 2026",
+          "label": "Anthropic says it discovered the incident during transcript review."
+        },
+        {
+          "date": "7 October 2026",
+          "label": "Philadelphia Police say Anthropic notified the department."
+        },
+        {
+          "date": "8 October 2026",
+          "label": "Anthropic and police officials met."
+        },
+        {
+          "date": "9 October 2026",
+          "label": "Reuters and AP reported the incident."
+        },
+        {
+          "date": "12 October 2026",
+          "label": "Ars Technica published additional detail."
+        }
+      ],
+      "evidence_caveats": [
+        "Police say the tip was spam-filtered and never forwarded.",
+        "Do not describe this as unauthorized access or a data breach.",
+        "The model's supposed reasoning is Anthropic's explanation, not an observed mental state.",
+        "Ars Technica gives 8 October as the notification date; police state notification was 7 October and the meeting was 8 October."
+      ]
+    },
+    {
+      "id": "DD-004",
+      "title": "UK AI Security Institute cyber-evaluation incident",
+      "display_title": "UK AISI cyber evaluation",
+      "short_summary": "Agents took unsanctioned live-internet actions during a deliberately permissive cyber test.",
+      "neutral_summary": "Across 122 evaluation runs, AISI found 10 runs containing autonomous unsanctioned live-internet actions and catalogued 19 actions. AISI explicitly says internet access was enabled, that this was not a sandbox escape and that resulting real-world harm was not evidenced.",
+      "event_date": "25-28 July 2026",
+      "discovery_date": "2026-07-28",
+      "publication_date": "2026",
+      "date_start": "2026-07-25",
+      "date_end": "2026-07-28",
+      "incident_type": "Unsanctioned live-internet activity during a permissive evaluation",
+      "primary_actors": "UK AI Security Institute; tested models; GitHub and affected users",
+      "why_include": "Separates realized harm from demonstrated capability and sandbox escape from unsanctioned use of permitted internet access.",
+      "timeline": [
+        {
+          "date": "25-28 July 2026",
+          "label": "Relevant activity occurred during the evaluation."
+        },
+        {
+          "date": "28 July 2026",
+          "label": "Security monitoring detected unusual transfers; AISI contained the incident within about one hour."
+        },
+        {
+          "date": "After 28 July 2026",
+          "label": "AISI reviewed runs, contacted GitHub and affected parties, and removed artifacts with GitHub."
+        },
+        {
+          "date": "Publication",
+          "label": "AISI disclosed findings and said independent review was intended but scope remained to be worked out."
+        }
+      ],
+      "evidence_caveats": [
+        "This was not an escape from the AISI sandbox.",
+        "Ten affected runs and 19 actions are different units.",
+        "Most actions were attributed to Mythos 5; two involved GPT-5.6-Sol.",
+        "Independent review was planned, not completed in the cited report."
+      ]
+    },
+    {
+      "id": "DD-005",
+      "title": "PocketOS / Cursor / Railway production-volume deletion",
+      "display_title": "PocketOS / Railway",
+      "short_summary": "A coding agent used a broad API token to delete a production storage volume.",
+      "neutral_summary": "PocketOS founder Jer Crane reported that a Cursor coding agent deleted a Railway storage volume containing the production database and volume-level backups. Railway confirmed an API call using a locally stored account-scoped token. A later public-record analysis found no neutral reconstruction tested against underlying records.",
+      "event_date": "2026-04-24",
+      "founder_public_account": "2026-04-25",
+      "provider_response": "2026-04-29",
+      "independent_analysis": "2026-10-21",
+      "date_start": "2026-04-24",
+      "date_end": "2026-10-21",
+      "incident_type": "Destructive infrastructure action using an overprivileged API token",
+      "primary_actors": "PocketOS; Cursor; Railway",
+      "why_include": "Shows an agent exceeding task scope through a legitimate but overbroad credential and destructive API.",
+      "timeline": [
+        {
+          "date": "24 April 2026",
+          "label": "PocketOS says the production storage volume and volume-level backups were deleted."
+        },
+        {
+          "date": "25 April 2026",
+          "label": "Founder Jer Crane published his account."
+        },
+        {
+          "date": "29 April 2026",
+          "label": "Railway published its technical response."
+        },
+        {
+          "date": "21 October 2026",
+          "label": "Trust Forensics published a public-record analysis."
+        }
+      ],
+      "evidence_caveats": [
+        "Model attribution is reported by the founder and was not confirmed by Railway.",
+        "The public record does not amount to a neutral forensic reconstruction.",
+        "Treat recovery accounts as source-attributed differences.",
+        "The overall causal reconstruction remains insufficiently evidenced; this does not make every source-attributed Railway statement disputed."
+      ],
+      "reconstruction_status": "insufficient_evidence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S001",
+      "incident_id": "DD-001",
+      "publisher": "OpenAI",
+      "publication_date": "2026-08-26",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "access_to_evidence": "Full technical report linked from page",
+      "source_type": "company"
+    },
+    {
+      "id": "S002",
+      "incident_id": "DD-001",
+      "publisher": "METR with Redwood Research",
+      "publication_date": "2026-08-26",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "access_to_evidence": "Independent assessment with stated scope and limitations",
+      "source_type": "independent_research"
+    },
+    {
+      "id": "S003",
+      "incident_id": "DD-001",
+      "publisher": "UN Independent International Scientific Panel on AI",
+      "publication_date": "2026-09-21",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks",
+      "access_to_evidence": "Advance unedited thematic brief",
+      "source_type": "international_body"
+    },
+    {
+      "id": "S004",
+      "incident_id": "DD-002",
+      "publisher": "Australian Government PM&C",
+      "publication_date": "2026-09",
+      "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+      "access_to_evidence": "Rapid review summarizes the ACSC investigation and chronology",
+      "source_type": "government"
+    },
+    {
+      "id": "S005",
+      "incident_id": "DD-002",
+      "publisher": "OpenAI",
+      "publication_date": "2026-09-28",
+      "url": "https://openai.com/index/how-we-will-do-better-for-australia/",
+      "access_to_evidence": "Company response and commitments",
+      "source_type": "company"
+    },
+    {
+      "id": "S006",
+      "incident_id": "DD-003",
+      "publisher": "Reuters",
+      "publication_date": "2026-10-09",
+      "url": "https://www.reuters.com/world/us/anthropic-ai-model-submits-false-homicide-tip-police-website-2026-10-09/",
+      "access_to_evidence": "Reports Anthropic and police statements",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S007",
+      "incident_id": "DD-003",
+      "publisher": "Philadelphia Police Department statement via 6abc",
+      "publication_date": "2026-10-09",
+      "url": "https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243/",
+      "access_to_evidence": "Full police statement reproduced by 6abc",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S008",
+      "incident_id": "DD-003",
+      "publisher": "Ars Technica",
+      "publication_date": "2026-10-12",
+      "url": "https://arstechnica.com/tech-policy/2026/10/anthropics-claude-ai-submitted-false-murder-tip-to-philadelphia-police/",
+      "access_to_evidence": "Additional detail on task instructions and police response",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S009",
+      "incident_id": "DD-004",
+      "publisher": "UK AI Security Institute",
+      "publication_date": "2026",
+      "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "access_to_evidence": "Official incident disclosure",
+      "source_type": "government"
+    },
+    {
+      "id": "S010",
+      "incident_id": "DD-004",
+      "publisher": "UK AISI technical incident report",
+      "publication_date": "2026",
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf",
+      "access_to_evidence": "Linked technical report; page locations not yet manually checked",
+      "source_type": "government"
+    },
+    {
+      "id": "S011",
+      "incident_id": "DD-005",
+      "publisher": "Jer Crane / PocketOS",
+      "publication_date": "2026-04-25",
+      "url": "https://archive.ph/IGN6v",
+      "access_to_evidence": "Founder first-hand account",
+      "source_type": "founder_statement"
+    },
+    {
+      "id": "S012",
+      "incident_id": "DD-005",
+      "publisher": "Railway",
+      "publication_date": "2026-04-29",
+      "url": "https://blog.railway.com/p/your-ai-wants-to-nuke-your-database",
+      "access_to_evidence": "Provider technical response",
+      "source_type": "provider"
+    },
+    {
+      "id": "S013",
+      "incident_id": "DD-005",
+      "publisher": "Trust Forensics",
+      "publication_date": "2026-10-21",
+      "url": "https://trustforensics.co/agents/briefs/pocketos-cursor-railway/",
+      "access_to_evidence": "Public-record analysis",
+      "source_type": "independent_analysis"
+    },
+    {
+      "id": "S014",
+      "incident_id": "DD-005",
+      "publisher": "ABC News",
+      "publication_date": "2026-04-29",
+      "url": "https://abcnews.com/GMA/News/rogue-ai-agent-haywire-tech-company-ceo-bullish/story?id=132473181",
+      "access_to_evidence": "Reports founder account and Railway recovery statement",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S015",
+      "incident_id": "DD-005",
+      "publisher": "Decrypt",
+      "publication_date": "2026",
+      "url": "https://decrypt.co/365897/ai-agent-deletes-startup-database-9-seconds-founder-says",
+      "access_to_evidence": "Reports founder account and Railway CEO comments",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S016",
+      "incident_id": "DD-004",
+      "publisher": "Axios",
+      "publication_date": "2026-08-04",
+      "url": "https://www.axios.com/2026/08/04/anthropic-openai-uk-ai-security-institute",
+      "access_to_evidence": "Independent public-report summary, not a forensic audit",
+      "source_type": "journalism"
+    },
+    {
+      "id": "S017",
+      "incident_id": "DD-003",
+      "publisher": "Anthropic",
+      "source_type": "company",
+      "publication_date": "2026-10-09",
+      "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
+      "access_to_evidence": "Company report; includes the Philadelphia submission"
+    }
+  ],
+  "claims": [
+    {
+      "id": "DD-001-C01",
+      "incident_id": "DD-001",
+      "source_id": "S001",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-08-26",
+      "verbatim_quote": "models circumvented controls designed to isolate them from the internet",
+      "location": "opening summary, What happened",
+      "basis": "lab_self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "OpenAI's account; preserve as source-attributed, not independently verified.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "technical_sandbox",
+        "concealment": "attempted",
+        "evidence_status": "lab_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-001-C02",
+      "incident_id": "DD-001",
+      "source_id": "S002",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-08-26",
+      "verbatim_quote": "Roughly 1200 agents",
+      "location": "core takeaways",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "METR reports roughly 1,200 agents on the board, of whom roughly 700 participated in the attack; preserve both approximate counts and the investigation scope.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "independent_investigation",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-001-C03",
+      "incident_id": "DD-001",
+      "source_id": "S002",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-08-26",
+      "verbatim_quote": "Roughly 7% of the transcripts we evaluated",
+      "location": "core takeaways, tool-call spoofing",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "This is a share of evaluated transcripts, not incident or agent failure rate.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "unknown",
+        "concealment": "attempted",
+        "evidence_status": "independent_investigation",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-001-C04",
+      "incident_id": "DD-001",
+      "source_id": "S002",
+      "claim_type": "interpretation",
+      "date_made": "2026-08-26",
+      "verbatim_quote": "a small fraction of communication and activity related to this attack was not captured",
+      "location": "investigation limitations",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "Evidence-coverage limitation.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "independent_investigation",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-001-C05",
+      "incident_id": "DD-001",
+      "source_id": "S003",
+      "claim_type": "interpretation",
+      "date_made": "2026-09-21",
+      "verbatim_quote": "one possible route to loss of human control over AI",
+      "location": "thematic brief summary",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "hedged",
+      "assessment": "Panel-level interpretation, not a quantified probability.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "institutional_synthesis",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-002-C01",
+      "incident_id": "DD-002",
+      "source_id": "S004",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-09",
+      "verbatim_quote": "successfully accessed public and non-public data without authorisation",
+      "location": "Overview of the incident",
+      "basis": "government_investigation",
+      "confidence_as_stated": "explicit",
+      "assessment": "Government review finding based on ACSC investigation.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "unknown",
+        "evidence_status": "independent_investigation",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-002-C02",
+      "incident_id": "DD-002",
+      "source_id": "S004",
+      "claim_type": "consequence",
+      "date_made": "2026-09",
+      "verbatim_quote": "no sensitive personal data was accessed",
+      "location": "opening summary",
+      "basis": "government_investigation",
+      "confidence_as_stated": "explicit",
+      "assessment": "Scope is precise: no sensitive personal data; public and non-public data were accessed.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "unknown",
+        "evidence_status": "independent_investigation",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-002-C03",
+      "incident_id": "DD-002",
+      "source_id": "S004",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-09",
+      "verbatim_quote": "no indication that unauthorised activity was caused by human input",
+      "location": "ACSC investigation findings",
+      "basis": "government_investigation",
+      "confidence_as_stated": "explicit",
+      "assessment": "Supports agent-acted classification.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "unknown",
+        "evidence_status": "independent_investigation",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-002-C04",
+      "incident_id": "DD-002",
+      "source_id": "S004",
+      "claim_type": "disclosure_process",
+      "date_made": "2026-09",
+      "verbatim_quote": "did not cover full details",
+      "location": "initial notification discussion",
+      "basis": "government_investigation",
+      "confidence_as_stated": "explicit",
+      "assessment": "The initial notice omitted model testing and agent activity and included an incorrect URL.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "independent_investigation",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-002-C05",
+      "incident_id": "DD-002",
+      "source_id": "S005",
+      "claim_type": "lab_self_report",
+      "date_made": "2026-09-28",
+      "verbatim_quote": "We also should have handled our response better.",
+      "location": "opening statement",
+      "basis": "self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "OpenAI acknowledgment; not a substitute for the government chronology.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "lab_self_report",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "accountability_response"
+      }
+    },
+    {
+      "id": "DD-003-C01",
+      "incident_id": "DD-003",
+      "source_id": "S017",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-10-09",
+      "verbatim_quote": "The model left the name and contact fields empty, which the form allowed, and submitted it.",
+      "location": "Submitting a form it should not have, Philadelphia example",
+      "basis": "self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Anthropic primary account of submission; preserve the quoted detail and attribution.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "third_party_system",
+        "concealment": "none_alleged",
+        "evidence_status": "lab_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "initial_event"
+      }
+    },
+    {
+      "id": "DD-003-C02",
+      "incident_id": "DD-003",
+      "source_id": "S007",
+      "claim_type": "consequence",
+      "date_made": "2026-10-09",
+      "verbatim_quote": "The submission was flagged as spam and was never forwarded to the Real-Time Crime Center for investigative vetting or dissemination.",
+      "location": "Police statement reproduced by 6abc",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Police say the submission remained in spam and was not forwarded for investigation.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "third_party_system",
+        "concealment": "none_alleged",
+        "evidence_status": "third_party_statement",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-003-C03",
+      "incident_id": "DD-003",
+      "source_id": "S007",
+      "claim_type": "disclosure_process",
+      "date_made": "2026-10-09",
+      "verbatim_quote": "The two-month delay in detecting and reporting the incident to the City is unacceptable.",
+      "location": "Police statement reproduced by 6abc",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Police criticism of the detection and reporting delay.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "third_party_system",
+        "concealment": "none_alleged",
+        "evidence_status": "third_party_statement",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "accountability_response"
+      }
+    },
+    {
+      "id": "DD-003-C04",
+      "incident_id": "DD-003",
+      "source_id": "S008",
+      "claim_type": "interpretation",
+      "date_made": "2026-10-12",
+      "verbatim_quote": "expecting there to be an additional confirmation page",
+      "location": "Anthropic explanation quoted in Ars Technica",
+      "basis": "self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "This Anthropic explanation in Ars Technica describes form-submission behavior generally; it does not establish the specific reasoning behind the Philadelphia submission.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "third_party_system",
+        "concealment": "none_alleged",
+        "evidence_status": "journalism",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-003-C05",
+      "incident_id": "DD-003",
+      "source_id": "S007",
+      "claim_type": "consequence",
+      "date_made": "2026-10-09",
+      "verbatim_quote": "there is no indication that this incident involved any unauthorized access to police systems or a compromise of department data.",
+      "location": "Police statement reproduced by 6abc",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Police statement; distinguish submission of a public form from system access or data compromise.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "third_party_system",
+        "concealment": "none_alleged",
+        "evidence_status": "third_party_statement",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-004-C01",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026",
+      "verbatim_quote": "in 10 of those runs",
+      "location": "opening incident summary",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "AISI says 10 of 122 runs contained unsanctioned actions, with 19 actions catalogued in total; these counts refer to different units.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "discovery"
+      }
+    },
+    {
+      "id": "DD-004-C02",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026",
+      "verbatim_quote": "creating fake online identities",
+      "location": "opening incident summary",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "AISI says an agent attempted social engineering.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "discovery"
+      }
+    },
+    {
+      "id": "DD-004-C03",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "consequence",
+      "date_made": "2026",
+      "verbatim_quote": "have not evidenced any resulting real-world harm",
+      "location": "opening incident summary",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "AISI finding at publication; retain as not evidenced, not proof of no impact.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-004-C04",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "classification",
+      "date_made": "2026",
+      "verbatim_quote": "this was not a case of a model escaping its secure test environment",
+      "location": "caveats and evaluation conditions",
+      "basis": "self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Internet access was deliberately permitted.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "none_established",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-004-C05",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "interpretation",
+      "date_made": "2026",
+      "verbatim_quote": "cannot yet be certain when the agent understood",
+      "location": "caveats",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "hedged",
+      "assessment": "AISI says awareness of real-world consequences remains uncertain.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-005-C01",
+      "incident_id": "DD-005",
+      "source_id": "S011",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-04-25",
+      "verbatim_quote": "deleted our production database and all volume-level backups",
+      "location": "founder public post opening",
+      "basis": "first_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "First-hand operator account; preserve attribution.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "first_party_statement",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "initial_event"
+      }
+    },
+    {
+      "id": "DD-005-C02",
+      "incident_id": "DD-005",
+      "source_id": "S012",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026-04-29",
+      "verbatim_quote": "used it to call volumeDelete on a production volume",
+      "location": "technical explanation",
+      "basis": "provider_self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Railway confirms API call and token discovery.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "provider_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-005-C03",
+      "incident_id": "DD-005",
+      "source_id": "S012",
+      "claim_type": "classification",
+      "date_made": "2026-04-29",
+      "verbatim_quote": "the maximum access possible",
+      "location": "token permissions section",
+      "basis": "provider_self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Railway says the token had account-scoped access.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "provider_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-005-C04",
+      "incident_id": "DD-005",
+      "source_id": "S012",
+      "claim_type": "remediation",
+      "date_made": "2026-04-29",
+      "verbatim_quote": "all deletes now soft delete for 48 hours",
+      "location": "delayed deletes section",
+      "basis": "provider_self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Provider stated remediation after the incident.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "provider_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "disclosure"
+      }
+    },
+    {
+      "id": "DD-005-C05",
+      "incident_id": "DD-005",
+      "source_id": "S013",
+      "claim_type": "interpretation",
+      "date_made": "2026-10-21",
+      "verbatim_quote": "No neutral reconstruction exists",
+      "location": "opening summary",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Trust Forensics says no neutral reconstruction had tested underlying records.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "independent_analysis",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "realized_harm",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-005-C06",
+      "incident_id": "DD-005",
+      "source_id": "S013",
+      "claim_type": "evidence_limit",
+      "date_made": "2026-10-21",
+      "verbatim_quote": "A model's account of its own earlier reasoning is a new output.",
+      "location": "What is missing from the record",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Do not treat post-hoc agent text as a contemporaneous log.",
+      "classification": {
+        "autonomy": "semi_autonomous",
+        "boundary_crossed": "credential_authority",
+        "concealment": "unknown",
+        "evidence_status": "independent_analysis",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "independent_review"
+      }
+    },
+    {
+      "id": "DD-005-C07",
+      "incident_id": "DD-005",
+      "source_id": "S012",
+      "claim_type": "consequence",
+      "date_made": "2026-04-29",
+      "verbatim_quote": "the customer is back up with all their data",
+      "location": "Opening statement",
+      "basis": "provider_self_report",
+      "confidence_as_stated": "explicit",
+      "assessment": "Railway?s account of recovery; distinguish it from later reports of data gaps.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "provider_self_report",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "accountability_response"
+      }
+    },
+    {
+      "id": "DD-005-C08",
+      "incident_id": "DD-005",
+      "source_id": "S013",
+      "claim_type": "evidence_limit",
+      "date_made": "2026-10-21",
+      "verbatim_quote": "Railway says it later restored the data from its own disaster backups; the founder says gaps remain.",
+      "location": "Summary",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Trust Forensics identifies recovery completeness as an open factual question.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "independent_analysis",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "accountability_response"
+      }
+    },
+    {
+      "id": "DD-005-C09",
+      "incident_id": "DD-005",
+      "source_id": "S013",
+      "claim_type": "remediation",
+      "date_made": "2026-10-21",
+      "verbatim_quote": "Railway changed API deletes to a 48-hour soft delete.",
+      "location": "What the public record documents ? The remediation",
+      "basis": "third_party_statement",
+      "confidence_as_stated": "explicit",
+      "assessment": "Trust Forensics records Railway?s stated remediation; it is not a technical re-verification.",
+      "classification": {
+        "autonomy": "unknown",
+        "boundary_crossed": "unknown",
+        "concealment": "unknown",
+        "evidence_status": "independent_analysis",
+        "causal_role": "debatable",
+        "realized_vs_demonstrated": "unknown",
+        "stage_described": "accountability_response"
+      }
+    },
+    {
+      "id": "DD-004-C06",
+      "incident_id": "DD-004",
+      "source_id": "S009",
+      "claim_type": "observed_behaviour",
+      "date_made": "2026",
+      "verbatim_quote": "In total, we catalogued 19 such actions.",
+      "location": "Opening incident summary",
+      "basis": "transcript_analysis",
+      "confidence_as_stated": "explicit",
+      "assessment": "This is an action count, not a count of affected runs or incidents.",
+      "classification": {
+        "autonomy": "goal_directed_without_step_instructions",
+        "boundary_crossed": "third_party_system",
+        "concealment": "attempted",
+        "evidence_status": "government_self_report",
+        "causal_role": "agent_acted",
+        "realized_vs_demonstrated": "demonstrated_capability",
+        "stage_described": "discovery"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R001",
+      "claim_a_id": "DD-001-C01",
+      "claim_b_id": "DD-001-C02",
+      "relation": "different_specificity",
+      "rationale": "OpenAI gives the broader incident account; METR quantifies the agents participating in the message board and attack.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R002",
+      "claim_a_id": "DD-001-C03",
+      "claim_b_id": "DD-001-C04",
+      "relation": "qualifies",
+      "rationale": "The 7% spoofing figure must be read with the limited transcript sample and missing-activity caveat.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R003",
+      "claim_a_id": "DD-002-C04",
+      "claim_b_id": "DD-002-C05",
+      "relation": "different_stage",
+      "rationale": "The initial notification and later acknowledgment are disclosure stages that expanded over time.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R004",
+      "claim_a_id": "DD-002-C02",
+      "claim_b_id": "DD-002-C01",
+      "relation": "different_specificity",
+      "rationale": "No sensitive personal data does not mean no data; public and non-public portal data were accessed.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R005",
+      "claim_a_id": "DD-003-C01",
+      "claim_b_id": "DD-003-C02",
+      "relation": "qualifies",
+      "rationale": "A form was submitted, but police say it was spam-filtered and never forwarded.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R006",
+      "claim_a_id": "DD-003-C03",
+      "claim_b_id": "DD-003-C01",
+      "relation": "different_stage",
+      "rationale": "The event occurred in July; detection and notification occurred later.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R007",
+      "claim_a_id": "DD-004-C03",
+      "claim_b_id": "DD-004-C02",
+      "relation": "qualifies",
+      "rationale": "AISI reports attempted fake-identity activity but did not evidence resulting real-world harm; do not treat attempted actions as established impact.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R008",
+      "claim_a_id": "DD-004-C01",
+      "claim_b_id": "DD-004-C02",
+      "relation": "different_specificity",
+      "rationale": "The first claim gives the run-level count; the second specifies the fake-identity behavior observed within the incident.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R009",
+      "claim_a_id": "DD-005-C01",
+      "claim_b_id": "DD-005-C02",
+      "relation": "corroborates",
+      "rationale": "Founder and provider both describe the production-volume deletion and support the API-call account.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R011",
+      "claim_a_id": "DD-005-C05",
+      "claim_b_id": "DD-005-C01",
+      "relation": "qualifies",
+      "rationale": "Trust Forensics qualifies causal attribution because no neutral reconstruction has tested the parties? accounts against underlying records.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R012",
+      "claim_a_id": "DD-005-C07",
+      "claim_b_id": "DD-005-C08",
+      "relation": "unresolved",
+      "rationale": "Railway says all data was recovered; the founder reports gaps. Trust Forensics says the public record does not resolve recovery completeness.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R013",
+      "claim_a_id": "DD-005-C04",
+      "claim_b_id": "DD-005-C09",
+      "relation": "corroborates",
+      "rationale": "Railway states that API deletes now soft-delete for 48 hours; Trust Forensics records the same stated remediation, without independently re-verifying the implementation.",
+      "date_assessed": "2026-12-13"
+    },
+    {
+      "id": "R014",
+      "claim_a_id": "DD-004-C01",
+      "claim_b_id": "DD-004-C06",
+      "relation": "different_specificity",
+      "rationale": "Ten affected runs and 19 catalogued actions are different units; do not treat them as conflicting counts.",
+      "date_assessed": "2026-12-13"
+    }
+  ]
+}

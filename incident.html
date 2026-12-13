@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Disclosure Delta · An evidence audit</title>
+  <meta name="description" content="An evidence-linked audit of how public accounts of AI-agent failures change as evidence accumulates.">
+  <meta property="og:title" content="The Disclosure Delta">
+  <meta property="og:description" content="What happens to an incident once the headlines move on.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,0..100,0..1,400..600;1,9..144,0..100,0..1,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="index.html" class="masthead-brand">DISCLOSURE DELTA / CASE FILE</a>
+      <nav class="masthead-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">The record</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="compare.html" class="nav-link">Compare</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="method.html" class="nav-link">Method</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <article class="main-content" id="incident-root">
+      <p class="empty-state">No records published in this edition.</p>
+    </article>
+
+    <aside class="marginalia" id="incident-notes" aria-label="Case notes" aria-live="polite">
+      <p class="marginalia-section-label">CASE FILE NOTES</p>
+      <div class="marginalia-body">
+        <p class="mono-quiet">Select a claim node to inspect its source wording, assessment, and provenance.</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="exhibit-drawer" id="exhibit-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Exhibit details">
+    <button type="button" class="btn" data-drawer-close style="margin-bottom: 1.5rem;">Close ×</button>
+    <div class="exhibit-drawer-body"></div>
+  </div>
+
+  <footer class="signature-block">
+    <div class="signature-grid">
+      <div>
+        <p style="margin:0;">Edition 01 · December 2026 · After the headlines.</p>
+        <p style="margin:0;">© Anwita D Pillai, 2026</p>
+      </div>
+      <div class="signature-counts" id="signature-counts"></div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/marginalia.js"></script>
+  <script src="js/timeline.js"></script>
+  <script>
+    (async function () {
+      const root = document.getElementById('incident-root');
+      const params = new URLSearchParams(window.location.search);
+      const incidentId = params.get('incident') || '';
+
+      try {
+        const data = await window.DeltaApp.loadData();
+        window.DeltaTimeline.renderIncidentPage(root, data, incidentId);
+      } catch (err) {
+        window.DeltaApp.renderEmptyState(root, 'No records published in this edition.');
+      }
+    })();
+  </script>
+</body>
+</html>

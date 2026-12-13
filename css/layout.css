@@ -1,0 +1,357 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Compact typographic running head */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--ledger);
+  border-bottom: 1px solid var(--rule);
+}
+
+.masthead-inner {
+  width: min(calc(100% - 48px), var(--page));
+  margin: 0 auto;
+  padding: 0.7rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.masthead-brand {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  border-bottom: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.masthead-brand:hover {
+  color: var(--biro);
+  border-bottom: none;
+}
+
+.masthead-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.masthead-nav a {
+  color: var(--carbon);
+  border-bottom: none;
+}
+
+.masthead-nav a:hover,
+.masthead-nav a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.masthead-nav .sep {
+  color: var(--dust);
+  user-select: none;
+}
+
+/* Two-paper full-height 12-column desk */
+.page-shell {
+  width: min(calc(100% - 48px), var(--page));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 0;
+  align-items: stretch;
+  min-height: calc(100vh - 140px);
+}
+
+/* Citation rail: 2 cols wide */
+.citation-rail {
+  grid-column: 1 / span 2;
+  padding: 3rem 1.5rem 3rem 0;
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  position: sticky;
+  top: 3rem;
+  align-self: start;
+}
+
+.rail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  border-bottom: none;
+  color: var(--dust);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+}
+
+.rail-item:hover,
+.rail-item.is-active {
+  color: var(--biro);
+  border-bottom: none;
+}
+
+.rail-item.is-active .rail-label {
+  text-decoration: underline;
+  text-decoration-color: var(--biro);
+  text-underline-offset: 4px;
+}
+
+.rail-label {
+  font-family: var(--body);
+  font-size: 0.85rem;
+  line-height: 1.3;
+  color: inherit;
+}
+
+/* Main reading surface (--ledger) */
+.main-content {
+  grid-column: 1 / span 8;
+  padding: 3rem 3.5rem 4rem 0;
+  min-width: 0;
+}
+
+.page-shell.has-rail .main-content {
+  grid-column: 3 / span 7;
+  padding: 3rem 3rem 4rem 2.5rem;
+}
+
+.page-shell.full-width .main-content {
+  grid-column: 1 / span 12;
+  padding: 2.5rem 0 4rem;
+}
+
+.compare-shell {
+  grid-template-rows: auto auto auto;
+  align-items: start;
+}
+
+.compare-intro {
+  grid-column: 1 / span 8;
+  grid-row: 1;
+  padding: 3rem 3.5rem 1.5rem 0;
+  min-width: 0;
+}
+
+.compare-record {
+  grid-column: 1 / span 8;
+  grid-row: 3;
+  padding: 0 3.5rem 4rem 0;
+  min-width: 0;
+}
+
+.compare-controls {
+  grid-column: 1 / span 8;
+  grid-row: 2;
+  padding: 0 3.5rem 0 0;
+  min-width: 0;
+}
+
+.compare-shell .marginalia {
+  grid-column: 9 / span 4;
+  grid-row: 3;
+  align-self: start;
+  min-height: calc(100vh - 45px);
+  height: calc(100vh - 45px);
+  overflow-y: auto;
+  position: sticky;
+  top: 45px;
+}
+
+/* Legal-pad marginalia sheet (--legalpad, full height, subtle ruled lines) */
+.marginalia {
+  grid-column: 9 / span 4;
+  background-color: var(--legalpad);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(2.1rem - 1px),
+    rgb(28 24 20 / 5%) calc(2.1rem - 1px),
+    rgb(28 24 20 / 5%) 2.1rem
+  );
+  border-left: 1px solid var(--rule);
+  padding: 3rem 2rem 4rem;
+  min-width: 0;
+}
+
+.page-shell:not(.compare-shell) > .marginalia {
+  position: sticky;
+  top: 45px;
+  align-self: start;
+  max-height: calc(100vh - 45px);
+  overflow-y: auto;
+}
+
+/* Signature block / Attestation footer */
+.signature-block {
+  width: min(calc(100% - 48px), var(--page));
+  margin: 0 auto;
+  padding: 1.5rem 0 2.5rem;
+  border-top: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.65;
+  color: var(--carbon);
+}
+
+.signature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.signature-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+
+.signature-counts span {
+  color: var(--dust);
+}
+
+.signature-counts strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* Responsive: Tablet & Mobile */
+@media (max-width: 1199px) {
+  .page-shell {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .citation-rail,
+  .main-content,
+  .page-shell.has-rail .main-content,
+  .marginalia {
+    grid-column: 1 / -1;
+    position: static;
+    padding: 2rem 0;
+  }
+
+  .citation-rail {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+    padding: 1.25rem 0;
+  }
+
+  .marginalia {
+    border-left: none;
+    border-top: 1px solid var(--rule);
+    padding: 2rem 1.5rem;
+  }
+
+  .page-shell:not(.compare-shell) > .marginalia {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .compare-intro,
+  .compare-controls,
+  .compare-record,
+  .compare-shell .marginalia {
+    grid-column: 1 / -1;
+  }
+
+  .compare-intro {
+    grid-row: 1;
+    padding: 2rem 0 1.5rem;
+  }
+
+  .compare-record {
+    grid-row: 3;
+    padding: 0 0 2rem;
+  }
+
+  .compare-controls {
+    grid-row: 2;
+    padding: 0;
+  }
+
+  .compare-shell .marginalia {
+    grid-row: 4;
+    min-height: 0;
+    height: auto;
+    overflow-y: visible;
+    position: static;
+  }
+
+  .signature-counts {
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .masthead-inner,
+  .page-shell,
+  .signature-block {
+    width: calc(100% - 40px);
+  }
+
+  .masthead-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+/* Print stylesheet */
+@media print {
+  .masthead,
+  .masthead-nav,
+  .filters-strip,
+  .citation-rail,
+  .btn,
+  .exhibit-drawer {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .page-shell {
+    display: block;
+    padding: 0;
+  }
+
+  .marginalia {
+    background: #fff;
+    background-image: none;
+    border-left: none;
+    border-top: 1px solid #ccc;
+    padding: 1rem 0 0;
+    margin-top: 2rem;
+    position: static;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-family: var(--mono);
+    font-size: 0.75em;
+  }
+}

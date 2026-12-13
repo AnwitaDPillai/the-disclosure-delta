@@ -1,0 +1,26 @@
+:root {
+  /* Annotation Desk palette */
+  --ledger: #E3E1D9;
+  --legalpad: #F0E5B8;
+  --ink: #1C1814;
+  --carbon: #4A4439;
+  --dust: #8C8576;
+  --red-pencil: #A8281A;
+  --biro: #1E3A63;
+  --highlighter: #F0D524;
+  --rule: rgb(28 24 20 / 12%);
+
+  /* Semantic aliases */
+  --paper: var(--ledger);
+  --ink-soft: var(--carbon);
+  --accent: var(--red-pencil);
+
+  /* Typography */
+  --display: "Fraunces", serif;
+  --body: "Newsreader", serif;
+  --mono: "Fragment Mono", monospace;
+
+  /* Layout & Motion */
+  --page: 1440px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

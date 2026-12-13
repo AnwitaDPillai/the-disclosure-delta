@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Disclosure Delta · An evidence audit</title>
+  <meta name="description" content="An evidence-linked audit of how public accounts of AI-agent failures change as evidence accumulates.">
+  <meta property="og:title" content="The Disclosure Delta">
+  <meta property="og:description" content="What happens to an incident once the headlines move on.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Fraunces:ital,opsz,SOFT,WONK,wght@0,9..144,0..100,0..1,400..600;1,9..144,0..100,0..1,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="index.html" class="masthead-brand">DISCLOSURE DELTA / CLAIM REGISTER</a>
+      <nav class="masthead-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">The record</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="compare.html" class="nav-link" aria-current="page">Compare</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="method.html" class="nav-link">Method</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell compare-shell">
+    <section class="compare-intro">
+      <span class="doc-mark" aria-hidden="true">¶</span>
+      <h2>Compare the accounts</h2>
+      <p class="standfirst">Different sources describe the same incident. Here they sit beside one another, and where they part ways the page says so.</p>
+      <p class="mono-quiet">A claim is one source-attributed statement. A comparison links two claims and explains how they relate. Select either to inspect its wording and evidence.</p>
+    </section>
+
+    <section class="compare-controls">
+      <div class="filters-strip" id="filters-strip" aria-label="Matrix filters">
+        <select class="filter-select" data-filter="autonomy" aria-label="Filter by autonomy">
+          <option value="">All autonomy</option>
+        </select>
+        <select class="filter-select" data-filter="boundary" aria-label="Filter by boundary">
+          <option value="">All boundaries</option>
+        </select>
+        <select class="filter-select" data-filter="concealment" aria-label="Filter by concealment">
+          <option value="">All concealment</option>
+        </select>
+        <select class="filter-select" data-filter="evidence_status" aria-label="Filter by evidence status">
+          <option value="">All evidence statuses</option>
+        </select>
+        <select class="filter-select" data-filter="source_type" aria-label="Filter by source type">
+          <option value="">All source types</option>
+        </select>
+        <button type="button" class="filter-reset" id="reset-filters">Reset</button>
+      </div>
+    </section>
+
+    <section class="compare-record">
+      <div class="matrix-wrap" id="matrix-wrap">
+        <div id="matrix-container"></div>
+      </div>
+
+      <p style="margin-top: 1.5rem;">
+        <button type="button" class="btn" id="export-csv-btn">Export the filtered set as CSV →</button>
+      </p>
+    </section>
+
+    <aside class="marginalia" id="compare-marginalia" aria-live="polite">
+      <div class="marginalia-body">
+        <p class="mono-quiet">Select a claim or comparison to inspect its wording and evidence.</p>
+      </div>
+
+      <p class="marginalia-section-label" style="margin-top: 2rem;">RELATIONSHIP NOTATION</p>
+      <ul class="legend-list">
+        <li>C · Corroborates</li>
+        <li>Q · Qualifies</li>
+        <li>S · Different specificity</li>
+        <li>D · Different definition</li>
+        <li>T · Different stage</li>
+        <li>K · Different confidence</li>
+        <li>X · Contradicts</li>
+        <li>N · Not comparable</li>
+        <li>U · Unresolved</li>
+      </ul>
+    </aside>
+  </main>
+
+  <div class="exhibit-drawer" id="exhibit-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Claim or comparison details">
+    <button type="button" class="btn" data-drawer-close style="margin-bottom: 1.5rem;">Close ×</button>
+    <div class="exhibit-drawer-body"></div>
+  </div>
+
+  <footer class="signature-block">
+    <div class="signature-grid">
+      <div>
+        <p style="margin:0;">Edition 01 · December 2026 · After the headlines.</p>
+        <p style="margin:0;">© Anwita D Pillai, 2026</p>
+      </div>
+      <div class="signature-counts" id="signature-counts"></div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/marginalia.js"></script>
+  <script src="js/matrix.js"></script>
+  <script src="js/filters.js"></script>
+  <script>
+    (async function () {
+      const container = document.getElementById('matrix-container');
+      const marginalia = new window.DeltaMarginalia(document.getElementById('compare-marginalia'));
+      const filtersStrip = document.getElementById('filters-strip');
+
+      try {
+        const data = await window.DeltaApp.loadData();
+        window.DeltaMatrix.renderMatrix(container, data, marginalia, {});
+        window.DeltaFilters.initFilters(filtersStrip, data, (state) => {
+          window.DeltaMatrix.renderMatrix(container, data, marginalia, state);
+        });
+      } catch (err) {
+        window.DeltaApp.renderEmptyState(container, 'No records published in this edition.');
+      }
+    })();
+  </script>
+</body>
+</html>
