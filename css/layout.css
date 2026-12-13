@@ -74,9 +74,13 @@
   border-bottom: none;
 }
 
-.masthead-nav a:hover,
-.masthead-nav a[aria-current="page"] {
+.masthead-nav a:hover {
   color: var(--ink);
+}
+
+.masthead-nav a[aria-current="page"] {
+  color: var(--biro);
+  font-weight: 600;
 }
 
 .masthead-nav .sep {
@@ -142,6 +146,18 @@
   grid-column: 1 / span 8;
   padding: 3rem 3.5rem 4rem 0;
   min-width: 0;
+}
+
+.about-artwork {
+  grid-column: 9 / span 4;
+  align-self: center;
+  padding: 3rem 0 4rem 1.5rem;
+}
+
+.about-artwork img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .page-shell.has-rail .main-content {
@@ -317,6 +333,16 @@
     height: auto;
     overflow-y: visible;
     position: static;
+  }
+
+  .about-artwork {
+    grid-column: 1 / -1;
+    padding: 0 0 2rem;
+  }
+
+  .about-artwork img {
+    max-width: min(100%, 32rem);
+    margin: 0 auto;
   }
 
   .signature-counts {
