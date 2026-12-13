@@ -36,9 +36,9 @@
   <main class="page-shell">
     <article class="main-content">
       <h2>Challenge the record!</h2>
-      <p class="standfirst">Found a misquotation, an incorrect coding, or a source we have missed? Tell us. Corrections are recorded, and the original stays visible alongside them.</p>
+      <p class="standfirst">Found a misquotation, an incorrect coding, or a source we have missed? Fill out the form and your email app will open a message addressed to us. Review it and press Send. Corrections are reviewed before being added to the record.</p>
 
-      <form class="correction-form" action="https://github.com/" method="get">
+      <form class="correction-form" id="correction-form">
         <div class="form-field">
           <label for="corr-incident">INCIDENT ID</label>
           <input id="corr-incident" name="incident_id" type="text" required>
@@ -60,7 +60,7 @@
           <textarea id="corr-explanation" name="explanation" rows="4" required></textarea>
         </div>
         <div>
-          <button type="submit" class="btn btn-biro">Submit a correction</button>
+          <button type="submit" class="btn btn-biro">Email this correction</button>
         </div>
       </form>
     </article>
@@ -76,5 +76,25 @@
     </div>
   </footer>
   <script src="js/app.js"></script>
+  <script>
+    document.getElementById('correction-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      var formData = new FormData(event.currentTarget);
+      var body = [
+        'Incident ID: ' + formData.get('incident_id'),
+        'Claim ID: ' + (formData.get('claim_id') || 'Not provided'),
+        'What should be corrected: ' + formData.get('what'),
+        'Supporting source URL: ' + formData.get('url'),
+        '',
+        'Explanation:',
+        formData.get('explanation')
+      ].join('\r\n');
+      var subject = 'Correction submission: ' + formData.get('incident_id');
+
+      window.location.href = 'mailto:anwitadpillai007@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  </script>
 </body>
 </html>
